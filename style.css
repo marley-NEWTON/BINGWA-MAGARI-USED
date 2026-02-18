@@ -575,5 +575,99 @@ b {
     .Menu {
     display: none;
 }
+    .hero {
+        height: 45vh;
+    }
+    .intro-all {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .side {
+        display: flex;
+        gap: 1rem;
+    }
+     .side img {
+        width: 100%;
+        height: auto;
+     }
+     .card-text {
+        width: 80%;
+     }
+     .all-cars {
+        display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     }
+     .all-cars img {
+        width: 100%;
+     }
+     .car-card {
+        background: none;
+        color: white;
+     }
+     .call {
+       margin-inline: 5rem;
+       padding: 3rem;
+     }
+    .footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+     }
+}
+
+
+@media(min-width: 1020px){
+       .call {
+        margin-inline: 15rem;
+       }
+       .footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+       }
+       .all-comment {
+        display: flex;
+         gap: 2rem;
+       }
+      .comments {
+        max-width: 100%;
+        margin-inline: 2rem;
+        font-family: Arial, sans-serif;
+        }
+        .card-txt {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card-uzj {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .huduma {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .about-us img {
+            width: 500px;
+        }
+        .p4 {
+            display: inline;
+        }
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        .contact {
+            height: 20vh;
+        }
 }
 /* End Media Q Section */
