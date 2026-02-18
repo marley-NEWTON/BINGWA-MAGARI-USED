@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+       <!-- Navigation Section -->
+    <div class="navigation">
+        <div class="logo">
+            <img src="images/ogopa.png" alt="" class="lg" width="95px">
+        </div>
+        <nav class="navbar">
+            <ul class="sidebar">
+                <li onclick=hideSidebar()><a href="#"><i class="fa-solid fa-x"></i>
+                    </a></li>
+                <li><a href="index.html">Nyumbani</a></li>
+                <!-- <li><a href="">Magari Yetu</a></li> -->
+                <li><a href="services.html">Huduma Zetu</a></li>
+                <li><a href="about.html">Kuhusu Sisi</a></li>
+                <li><a href="ushuhuda.html">Ushuhuda</a></li>
+                <li><a href="contact.html">Wasiliana Nasi</a></li>
+                <li><a href="https://www.facebook.com/bingwawamagariused" target="_blank"><Button class="cta">Magari Yetu</Button></a></li>
+            </ul>
+            <ul>
+                <li class="hideOnMobile"><a href="index.html">Nyumbani</a></li>
+                <!-- <li class="hideOnMobile"><a href="">Magari Yetu</a></li> -->
+                <li class="hideOnMobile"><a href="services.html">Huduma Zetu</a></li>
+                <li class="hideOnMobile"><a href="about.html">Kuhusu Sisi</a></li>
+                <li class="hideOnMobile"><a href="ushuhuda.html">Ushuhuda</a></li>
+                <li class="hideOnMobile"><a href="contact.html">Wasiliana Nasi</a></li>
+                <li class="hideOnMobile"><a href="https://www.facebook.com/bingwawamagariused" target="_blank"><Button class="cta">Magari Yetu</Button></a></li>
+                <li class="Menu" onclick=showSidebar()><a href="#"><i class="fa-solid fa-bars-staggered"></i>
+                    </a></li>
+            </ul>
+        </nav>
+    </div>
+    <!--End Navigation Section -->
+
+    <!-- Contact Section -->
+    <section class="contact">
+    <h2><span>Wasiliana</span> Nasi</h2>
+    <p class="p1">Tupo tayari kukuhudumia wakati wowote. Wasiliana nasi kupitia njia zifuatazo:</p>
+
+    <div class="contact-box">
+        <p>📞 Simu: +255 711 398 600 | +255 765 708 039</p>
+        <p>💬 WhatsApp: <a href="https://wa.me/255765708039" target="_blank">Chat Sasa</a></p>
+        <p>📧 Email: mbegamrisho17@gmail.com</p>
+        <p>📍 Location: Dar Es Salaam, Tanzania</p>
+    </div>
+</section>
+
+    <!--End Contact Section -->
+
+
+       <!-- Footer Section -->
+     <div class="footer">
+        <div class="footer-logo">
+            <h2>BINGWA MAGARI USED</h2>
+            <p>Na Laki Nane Tajiri...</p>
+        </div>
+        <div class="socials">
+            <p><span>Tufollow</span> Mitandaoni</p>
+           <a href="https://www.facebook.com/bingwawamagariused" target="_blank">
+            <img src="images/Facebook_f_logo_(2019).svg" alt="" width="30px">
+        </a>
+           <a href="https://www.instagram.com/bingwa_wa_magari_used/">
+            <img src="images/insta.svg" alt="" width="30px">
+        </a>
+           <a href="https://wa.me/255765708039" target="_blank">
+            <img src="images/WhatsApp.svg" alt="" width="30px">
+        </a>
+        </div>
+        <div class="footer-cp">
+            <p>© <script>document.write(new Date().getFullYear())</script> 
+                Bingwa wa Magari Used. <br> All Rights Reserved. <br>
+                | Designed & Developed by <br>[36 CHOSEN ONE ICT SOLUTIONS]
+            </p>
+        </div>
+     </div>
+
+    <!--End Footer Section -->
+
+    <script>
+        function showSidebar() {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar() {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+
+</body>
+</html>
